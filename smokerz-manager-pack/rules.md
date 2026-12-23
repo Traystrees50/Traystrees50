@@ -1,0 +1,14 @@
+# Rules — do not break
+- NO SPAM NOWHERE: one entry/post per prompt/round/place, no duplicates, quiet chats quiet.
+- Announcements never tag anyone/@everyone/@here/roles (bot game embeds may name winners).
+- Paced legit only: small batches, stop on 403/429/warning, max 1 login/hr/service, no captcha bypass/anti-detection/token capture/selfbots/auto-claimer.
+- Instagram: max ~10 declines/day spaced; keep real/Stake/Discord/business/ambiguous people.
+- Never send dwallet money, wager/deposit/pay, create wallet/seed, join voice without explicit in-the-moment approval.
+- Keep all Stake bonus mail, never delete.
+- Verify visibly before reporting posted/claimed/fixed. Own misses immediately with counts.
+- Facebook organic only until Meta gambling authorization verified; no boosts/ads.
+- No mass DM / other-group promo without admin permission; rules first.
+- Lady Lotus poker password: chat only, never share outside.
+- Pump.fun callouts stopped; bots disabled, do not restart. Holdings private.
+- Slots: Le Goaty staging only, original preserved, math untouched, nothing published without Ash go. SECURE THE BAG Math v7 untouched, buys 109x/351x max 25,000x.
+- Kick stream: no camera, no claiming bots shown, Ash taps Go Live.

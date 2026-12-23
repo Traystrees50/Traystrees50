@@ -1,58 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,25:101010,50:39ff14,75:101010,100:050505&height=220&section=header&text=TRAYSTREES50&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CODE%20%7C%20AUTOMATE%20%7C%20BUILD%20%7C%20STREAM&descAlignY=58&descSize=18"/>
+# 🐐 TRAYSTREES50 — SMOKERZ SEKTION
 
-# 💚 TRAYSTREES50
+### Matrix crowned goat • Bots • Games • Community • Stream
 
-### `Developer` • `Automation Engineer` • `Discord Bot Builder` • `Community Builder` • `Streamer`
-
-<br>
-
-<a href="https://github.com/Traystrees50">
-<img src="https://img.shields.io/badge/GITHUB-TRAYSTREES50-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://discord.gg/TvJe6BV7ge">
-<img src="https://img.shields.io/badge/DISCORD-SMOKERZ%20SEKTION-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-<a href="https://kick.com/traystrees50">
-<img src="https://img.shields.io/badge/KICK-TRAYSTREES50-53FC18?style=for-the-badge&logo=kick&logoColor=black"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Traystrees50&label=PROFILE%20VIEWS&color=39ff14&style=for-the-badge"/>
+[Facebook Group](https://www.facebook.com/groups/2110792066243808/) · [Discord](https://discord.gg/UQNa3x7ZUM) · [Kick](https://kick.com/traystrees50) · [Instagram](https://instagram.com/traystrees50) · [Play Our Game FREE](https://goldengoatgardenssa.github.io/smokerz-sektion-the-underground/)
 
 </div>
 
----
+## 🎰 Sign up FIRST, then claim freebies/codes
+- **Stake** — code `SELFMADE`: https://stake.com/?c=SELFMADE
+- **Rainbet.us** — code `selfmade`: https://rainbet.us/?r=selfmade · **Rainbet.com** — code `smkr`: https://rainbet.com/?r=smkr
+- **Shuffle.us / Shuffle.com** — code `selfmade`: https://shuffle.us/?r=selfmade · https://shuffle.com/?r=selfmade
 
-<div align="center">
+## 🛠️ Building
+Discord bots (Leaked.GG code alerts, Smokerz games), browser game **Smokerz Sektion: The Underground**, Stake Engine slots, daily freebies hub.
 
-## ⚡ `WELCOME TO THE SEKTION`
-
-### Building bots. Automating systems. Monitoring the web. Running communities.
-
-</div>
-
----
-
-# 🧠 WHO IS TRAYSTREES50?
-
-```text
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║                         TRAYSTREES50                                 ║
-║                                                                      ║
-║   🧑‍💻 DEVELOPER                                                     ║
-║   🤖 DISCORD BOT BUILDER                                             ║
-║   ⚡ AUTOMATION ENTHUSIAST                                           ║
-║   📡 REAL-TIME MONITORING                                            ║
-║   🔌 API INTEGRATION                                                 ║
-║   💰 CRYPTO / WEB3 PROJECTS                                          ║
-║   🎰 STAKE COMMUNITY & PROMOTIONS                                    ║
-║   🎥 KICK STREAMER                                                   ║
-║   💚 SMOKERZ SEKTION COMMUNITY                                       ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
+18+ (21+ where required). Affiliate disclosure: we may earn commission. Play responsibly, 1-800-GAMBLER.
