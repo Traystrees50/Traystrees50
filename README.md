@@ -49,8 +49,6 @@ New accounts only where noted — sign up with the code, then claim the freebies
 | **LIQD** | https://liqd.com/?invite=traystrees50 | `traystrees50` |
 | **Punt** | https://punt.com/c/50eivc | — |
 | **Winna** | https://winna.com/?bonus-center=true&SELFMADE | `SELFMADE` |
-| **GrowRoll** | https://growroll.org/r/selfmade | `selfmade` |
-| **SpinBazz** | https://www.spinbazz.com/?ref=SELFMADE | `SELFMADE` |
 | **Moon** | https://moon.com/?c=selfmade | `selfmade` |
 | **Chanced** | https://chanced.com/c/v5a5yh | — |
 | **Modo** | https://modo.us/?referralCode=Z901K9 | `Z901K9` |
