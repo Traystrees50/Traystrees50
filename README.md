@@ -40,8 +40,7 @@ I'm the founder of **Smokerz Sektion**, building live community tools, Discord b
 | 🌃 [**smokerz-sektion-the-underground**](https://github.com/Traystrees50/smokerz-sektion-the-underground) | The Underground — free browser game: casino floor, poker, sportsbook, slots, leaderboard, and real giveaway entries. |
 | ⚡ **LEAKED.GG & Active Code Tools** | Discord alerts for verified bonus codes as soon as they drop. |
 | 🎮 **Smokerz Faucet Bot** | Discord games and tipping — rumbles, trivia, crash, chicken, and more. |
-| 🎰 [**stakeengine-slot**](https://github.com/Traystrees50/stakeengine-slot) | SECURE THE BAG — Stake Engine slot game. |
-| 📊 [**stake-monitor**](https://github.com/Traystrees50/stake-monitor) | Stake live-odds movement monitor with Discord alerts. |
+| 📊 [**stake-monitor**](https://github.com/Traystrees50/stake-monitor) | Polls public sources for Stake bonus codes and posts new finds to Discord. |
 | 🎁 [**CLAIMRR.GG**](https://github.com/Traystrees50/CLAIMRR.GG) | Claimr Discord bonus-code automation. |
 
 ## 🛠️ Stack
